@@ -250,7 +250,7 @@
 
     .cards {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 16px;
     }
 
@@ -508,11 +508,11 @@
 
           <h1>Марина<br>Степанова</h1>
 
-          <div class="role">QA Engineer</div>
+          <div class="role">Manual QA Engineer</div>
 
           <p class="lead">
-            Помогаю делать приложения и сайты стабильнее, находя проблемы до того,
-            как их увидят пользователи.
+            Тестирую мобильные и веб-продукты, нахожу слабые места в требованиях
+            и помогаю команде замечать критические проблемы до релиза.
           </p>
 
           <div class="hero-actions">
@@ -545,35 +545,47 @@
 
         <div class="cards">
           <article class="card reveal">
-            <h3>Тестирование</h3>
-            <p>Функциональное, регрессионное, sanity- и исследовательское тестирование.</p>
+            <h3>Тестирование и тест-дизайн</h3>
+            <p>Функциональное, регрессионное, smoke/sanity, исследовательское и интеграционное тестирование. Классы эквивалентности, граничные значения, таблицы решений.</p>
           </article>
 
           <article class="card reveal">
-            <h3>API</h3>
-            <p>REST API, Postman, Swagger, Charles Proxy, HTTP, JSON.</p>
+            <h3>Требования и релизы</h3>
+            <p>Анализ бизнес- и системных требований, поиск противоречий, командное согласование спорных сценариев. Приоритизация проверок и оценка рисков перед релизами.</p>
           </article>
 
           <article class="card reveal">
-            <h3>Документация</h3>
-            <p>Тест-кейсы, чек-листы, баг-репорты, актуализация тестовой базы.</p>
+            <h3>API и данные</h3>
+            <p>REST API, HTTP, JSON, Postman, Swagger / OpenAPI. SQL: SELECT, JOIN, GROUP BY, подзапросы. Проверка данных через DBeaver, базовые нефункциональные проверки.</p>
+          </article>
+
+          <article class="card reveal">
+            <h3>Web и Mobile</h3>
+            <p>DevTools, BrowserStack, Figma, Android Studio, Xcode, Charles Proxy. Анализ ошибок и логов в Logcat и Xcode Console, проверка удобства и совместимости.</p>
           </article>
         </div>
 
-        <div class="tags reveal">
-          <span class="tag">Charles</span>
+        <div class="tags reveal" aria-label="Инструменты и технологии">
           <span class="tag">Postman</span>
-          <span class="tag">Swagger</span>
+          <span class="tag">Swagger / OpenAPI</span>
+          <span class="tag">Charles Proxy</span>
           <span class="tag">SQL</span>
           <span class="tag">DBeaver</span>
-          <span class="tag">Jira</span>
-          <span class="tag">Confluence</span>
-          <span class="tag">Яга</span>
-          <span class="tag">TestIT</span>
+          <span class="tag">Git</span>
           <span class="tag">DevTools</span>
+          <span class="tag">BrowserStack</span>
           <span class="tag">Android Studio</span>
           <span class="tag">Xcode</span>
+          <span class="tag">Logcat</span>
+          <span class="tag">Xcode Console</span>
           <span class="tag">Figma</span>
+          <span class="tag">Jira</span>
+          <span class="tag">Яндекс Трекер</span>
+          <span class="tag">Яга</span>
+          <span class="tag">TestIT</span>
+          <span class="tag">Confluence</span>
+          <span class="tag">Miro</span>
+          <span class="tag">Яндекс.Метрика</span>
         </div>
       </div>
     </section>
@@ -623,26 +635,28 @@
       <div class="container">
         <div class="section-head reveal">
           <div class="section-kicker">Опыт</div>
-          <h2>Рабочие обязанности</h2>
+          <h2>Опыт и вклад</h2>
         </div>
 
         <div class="experience reveal">
           <h2 style="font-size: clamp(34px, 4vw, 50px);">QA Engineer</h2>
-          <div class="company">РТК ИТ+</div>
+          <div class="company">РТК ИТ · август 2023 — июль 2026</div>
 
           <p>
-            Тестирование мобильных приложений на iOS и Android, веб-сайта и REST API.
+            Тестировала мобильные приложения для iOS и Android, а также связанные Web- и API-сценарии.
+            Три проекта сопровождала с ранних этапов до первого релиза и последующих обновлений.
           </p>
 
-          <div class="experience-subtitle">Основные задачи</div>
+          <div class="experience-subtitle">Основные задачи и результаты</div>
 
           <ul>
-            <li>Тестирование новых функциональностей и проведение регрессионного тестирования.</li>
-            <li>Составление и актуализация тестовой документации.</li>
-            <li>Заведение баг-репортов и определение их критичности.</li>
-            <li>Проверка реализации требований и соответствия дизайн-макетам.</li>
-            <li>Взаимодействие с разработчиками, аналитиками и дизайнерами.</li>
-            <li>Участие в дейли, демо, грумингах и ретро.</li>
+            <li>С нуля разрабатывала тестовую документацию: тест-кейсы, чек-листы и наборы регрессионных проверок.</li>
+            <li>Выявляла критические дефекты на этапе предрелизного тестирования, помогала оценивать риски.</li>
+            <li>Находила противоречия в бизнес- и системных требованиях, инициировала обсуждения с аналитиками, разработчиками и продактом.</li>
+            <li>Предлагала улучшения требований и пользовательских сценариев с учетом бизнес-логики и удобства использования.</li>
+            <li>Проводила функциональное, регрессионное и исследовательское тестирование, проверяла интеграции.</li>
+            <li>Тестировала REST API через Postman, анализировала сетевые запросы через Charles Proxy.</li>
+            <li>Проверяла соответствие интерфейсов макетам, оформляла баг-репорты, проверяла аналитические события в Яндекс.Метрике.</li>
           </ul>
         </div>
       </div>
@@ -659,13 +673,15 @@
 
         <div class="about-copy reveal">
           <p>
-            Изначально я пришла в тестирование, потому что мне нравится разбираться
-            в сложных системах, искать неочевидные сценарии и делать продукты более
-            надежными и удобными для пользователей.
+            У меня более трех лет опыта в ручном тестировании. Люблю погружаться в бизнес-логику,
+            искать неочевидные сценарии и замечать противоречия в требованиях еще до реализации.
+            Не подменяю аналитика или продакта: предлагаю идеи, инициирую обсуждения
+            и вместе с командой ищу решения, удобные для пользователей.
           </p>
 
           <p>
-            В свободное время читаю фэнтези, хожу в походы, учусь новому и занимаюсь творчеством. Ещё со мной живут английский сеттер Цирилла 🐕 и кот Немо 🐈.
+            В свободное время читаю фэнтези, играю в видеоигры, занимаюсь 3D и хожу в походы с палаткой.
+            А еще провожу время со своими животными — английским сеттером Цири и котом Немо. 🐕🐈
           </p>
         </div>
       </div>
